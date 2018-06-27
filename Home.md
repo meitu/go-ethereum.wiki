@@ -1,1 +1,1 @@
-[测试与验证](https://github.com/meitu/go-ethereum/wiki/%E6%B5%8B%E8%AF%95%E4%B8%8E%E9%AA%8C%E8%AF%81)
+[搭建私链](https://github.com/meitu/go-ethereum/wiki/%E6%90%AD%E5%BB%BA%E7%A7%81%E9%93%BE)
