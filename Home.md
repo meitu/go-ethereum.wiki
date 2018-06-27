@@ -1,1 +1,1 @@
-Welcome to the go-ethereum wiki!
+[测试与验证](https://github.com/meitu/go-ethereum/wiki/%E6%B5%8B%E8%AF%95%E4%B8%8E%E9%AA%8C%E8%AF%81)
